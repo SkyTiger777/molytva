@@ -1,0 +1,9 @@
+# robots.txt — Молитовник
+# Перед публікацією замініть example.com на реальний домен.
+
+User-agent: *
+Allow: /
+Disallow: /*?q=
+Crawl-delay: 1
+
+Sitemap: https://example.com/sitemap.xml
